@@ -1,6 +1,6 @@
-@Library('jenkins-pipeline@main') _
+@Library('jenkins-pipeline@1f832c9495b4184453859a25d4ada6875ba0db2d') _
 
-ciPipeline(
+restrictedProductPipeline(
     githubCredentials: 'github-credentials',
     harborCredentials: 'harbor-robot-claude-project',
     // k3d dev/prod namespace 專屬固定 NodePort（跨專案不得重複，2026-07-16 已用
